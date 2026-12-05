@@ -40,7 +40,7 @@ I'm a backend-focused software engineer working on **distributed systems, event-
 
 | Role | Period | Highlights |
 |:--|:--|:--|
-| **Associate Software Engineer** | Oct 2026 – Present | Led the LACChain integration alongside Polygon for a verifiable-credentials platform, keeping every existing credential verifiable; delivered the read and query optimisations above |
+| **Associate Software Engineer** | Oct 2026 – Present | Main developer on the LACChain (Hyperledger Besu) integration alongside Polygon for a verifiable-credentials platform, keeping every existing credential verifiable; delivered the read and query optimisations above |
 | **Software Engineer Intern** | May 2025 – Sep 2026 | Bulk credential issuance on a BullMQ + Redis processor, verifiable presentations end to end, concurrency-safe ticket booking with atomic DB operations, gift-card commerce backend |
 | **Mobile Application Developer Intern** | Jan 2025 – Mar 2025 | React + Zustand web apps, React Native (Expo) mobile apps, JWT auth with NestJS + GraphQL, XState workflows |
 
@@ -95,16 +95,6 @@ Online examination platform: JWT roles, exam-creation wizard, full-screen timed 
 `Spring Boot` `Java 17` `MongoDB Atlas` `React`
 
 </td>
-<td width="50%" valign="top">
-
-#### 🌐 [KK.DEV portfolio sites](https://kishore-kumar-j.vercel.app)
-Three portfolio builds: a [developer-terminal site](https://kishore-kumar-j.vercel.app), a [scroll-driven 3D film](https://kk-dev-rho.vercel.app) and an [immersive 3D engineering world](https://kk-universe.vercel.app), with quality tiers and reduced-motion fallbacks.
-
-`React` `TypeScript` `Three.js` `R3F` `GSAP`
-
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### 👛 [Blockchain Wallet (mobile)](https://github.com/Kishore2212061/blockchain-wallet)

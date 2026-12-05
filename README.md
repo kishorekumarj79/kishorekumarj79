@@ -107,14 +107,6 @@ Three portfolio builds: a [developer-terminal site](https://kishore-kumar-j.verc
 <tr>
 <td width="50%" valign="top">
 
-#### 🛒 [Storefront Rebuild](https://github.com/kishorekumarj79/brator-replica)
-An auto-parts storefront frontend rebuilt from scratch in Tailwind CSS. [Live demo ↗](https://brator-replica.vercel.app)
-
-`JavaScript` `Tailwind CSS` `Vercel`
-
-</td>
-<td width="50%" valign="top">
-
 #### 👛 [Blockchain Wallet (mobile)](https://github.com/Kishore2212061/blockchain-wallet)
 A React Native (Expo) wallet app exploring key management and on-chain transactions on mobile.
 

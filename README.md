@@ -40,7 +40,7 @@ I'm a backend-focused software engineer working on **distributed systems, event-
 
 | Role | Period | Highlights |
 |:--|:--|:--|
-| **Associate Software Engineer** | Oct 2026 – Present | Main developer on the LACChain (Hyperledger Besu) integration alongside Polygon for a verifiable-credentials platform, keeping every existing credential verifiable; delivered the read and query optimisations above |
+| **Associate Software Engineer** | Oct 2026 – Present | Primary developer on the LACChain (Hyperledger Besu) integration alongside Polygon for a verifiable-credentials platform, keeping every existing credential verifiable; delivered the read and query optimisations above |
 | **Software Engineer Intern** | May 2025 – Sep 2026 | Bulk credential issuance on a BullMQ + Redis processor, verifiable presentations end to end, concurrency-safe ticket booking with atomic DB operations, gift-card commerce backend |
 | **Mobile Application Developer Intern** | Jan 2025 – Mar 2025 | React + Zustand web apps, React Native (Expo) mobile apps, JWT auth with NestJS + GraphQL, XState workflows |
 

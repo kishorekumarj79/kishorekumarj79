@@ -1,8 +1,8 @@
 <div align="center">
 
 <p align="center">
-  <img width="71%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080C09,100:1F3A2A&height=270&section=header&text=Kishore%20Kumar%20J&fontSize=56&fontColor=F0F2E9&fontAlignY=40&desc=Associate%20Software%20Engineer%20%C2%B7%20Backend%20and%20Distributed%20Systems&descSize=17&descAlignY=60&descAlign=50" alt="Kishore Kumar J" />
-  <img width="22.5%" src="assets/avatar.png" alt="Pixel portrait of Kishore Kumar J" />
+  <img height="210" src="https://capsule-render.vercel.app/api?type=waving&color=0:080C09,100:1F3A2A&height=270&section=header&text=Kishore%20Kumar%20J&fontSize=56&fontColor=F0F2E9&fontAlignY=40&desc=Associate%20Software%20Engineer%20%C2%B7%20Backend%20and%20Distributed%20Systems&descSize=17&descAlignY=60&descAlign=50" alt="Kishore Kumar J" />
+  <img height="210" src="assets/portrait.png" alt="Pixel portrait of Kishore Kumar J" />
 </p>
 
 <p align="center">

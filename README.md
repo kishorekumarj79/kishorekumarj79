@@ -2,6 +2,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080C09,100:1F3A2A&height=190&section=header&text=Kishore%20Kumar%20J&fontSize=56&fontColor=F0F2E9&fontAlignY=36&desc=Associate%20Software%20Engineer%20%C2%B7%20Backend%20and%20Distributed%20Systems&descSize=17&descAlignY=58&descAlign=50" alt="Kishore Kumar J" />
 
+<img src="assets/avatar.png" width="170" alt="Pixel portrait of Kishore Kumar J" />
+
 <a href="https://kishore-kumar-j.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=A6D69B&center=true&vCenter=true&width=640&height=40&lines=Backend+systems+that+hold+up+under+load;Event-driven+workflows+%C2%B7+queues+%C2%B7+caching;Verifiable+credentials+on+Polygon+%26+LACChain" alt="Backend systems that hold up under load" />
 </a>

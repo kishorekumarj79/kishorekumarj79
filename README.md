@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/header.png" alt="Kishore Kumar J — Associate Software Engineer, Backend and Distributed Systems" />
+<img width="100%" src="assets/banner.png" alt="Kishore Kumar J — Associate Software Engineer, Backend and Distributed Systems" />
 
 <p align="center">
 <a href="https://kishore-kumar-j.vercel.app">
